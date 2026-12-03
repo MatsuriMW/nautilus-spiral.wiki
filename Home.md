@@ -1,5 +1,7 @@
 # 🌀 螺旋日程（Nautilus Spiral）功能文档
 
+**简体中文** · [English](Home.en)
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/MatsuriMW/nautilus-spiral/main/assets/hero-banner.svg" width="100%" alt="螺旋日程 Nautilus Spiral — 由日记驱动的 Obsidian 螺旋日计划" />

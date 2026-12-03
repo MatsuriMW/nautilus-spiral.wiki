@@ -1,4 +1,4 @@
-**🌀 螺旋日程功能文档**
+### 中文文档
 
 - [首页：架构与文档索引](Home)
 - [01 · 安装与快速开始](01-Quick-Start)
@@ -9,10 +9,21 @@
 - [06 · Agent Deck、日历、游戏与小组件联动](06-Integrations-and-Agent-Deck)
 - [07 · 设置项、命令面板与常见问题](07-Settings-Commands-and-FAQ)
 
+### English Docs
+
+- [Home: Overview & Index](Home.en)
+- [01 · Install & Quick Start](01-Quick-Start.en)
+- [02 · Daily Note Syntax & Priorities](02-Daily-Note-Syntax.en)
+- [03 · Spiral Dial, Scheduling & Capacity](03-Spiral-and-Scheduling.en)
+- [04 · Execution, Timing & Pomodoro](04-Execution-Timing-and-Pomodoro.en)
+- [05 · Day Review, 6D Analytics & Overview](05-Review-and-Calibration.en)
+- [06 · Agent Deck, Calendars & Widgets](06-Integrations-and-Agent-Deck.en)
+- [07 · Settings, Commands & FAQ](07-Settings-Commands-and-FAQ.en)
+
 ---
 
-**相关入口**
-- [GitHub 仓库](https://github.com/MatsuriMW/nautilus-spiral)
-- [Releases 下载](https://github.com/MatsuriMW/nautilus-spiral/releases/latest)
-- [问题反馈（Issues）](https://github.com/MatsuriMW/nautilus-spiral/issues)
+**Links**
+- [GitHub Repository](https://github.com/MatsuriMW/nautilus-spiral)
+- [Releases](https://github.com/MatsuriMW/nautilus-spiral/releases/latest)
+- [Issues](https://github.com/MatsuriMW/nautilus-spiral/issues)
 - [Roadmap](https://matsuri.site/portfolio/journal-workflow/#wishlist)

@@ -1,5 +1,7 @@
 # Agent Deck、日历、游戏与小组件联动
 
+**简体中文** · [English](06-Integrations-and-Agent-Deck.en)
+
 本页说明螺旋日程与外部数据源及客户端的集成方式：Agent Deck、独立 AI 会话扫描、只读日历同步、游戏时间追踪、macOS 桌面小组件、Telegram Companion，以及各平台能力支持矩阵。
 
 ---
@@ -35,7 +37,12 @@
 两条日历通道均为**只读拉取**，不回写外部日历也不修改日记正文；支持同时启用并自动去重：
 
 - **macOS 日历**：在「日历与提醒」开启「读 macOS 日历」。首次使用需已安装 Xcode 命令行工具（`xcode-select --install`）并向 Obsidian 授予系统日历读取权限。
-- **Google 日历**：在 Google Cloud Console 创建「桌面应用」类型 OAuth 客户端（仅需 `calendar.readonly` 只读作用域），填入客户端 ID 与密钥后完成授权。密钥与令牌存入系统钥匙串（`secretStorage`），不落盘进插件 `data.json`。
+- **Google 日历**：需使用你自己的 Google Cloud 桌面 OAuth 客户端（插件不内置公共密钥，一次配置约 5 分钟）：
+  1. 在 [Google Cloud Console](https://console.cloud.google.com/) 新建项目；
+  2. 在「API 和服务 → 库」启用 **Google Calendar API**；
+  3. 在「OAuth 权限请求页面」选「外部」，填写应用名与邮箱，并在「测试用户」中加入你的 Google 账号（保持「测试」状态时授权每 7 天过期一次，可在该页点击「发布」避免频繁过期）；
+  4. 在「凭据 → 创建凭据 → OAuth 客户端 ID」选择**桌面应用**，获取客户端 ID 与密钥；
+  5. 在螺旋日程「日历与提醒」页开启「读 Google 日历」，填入 ID 与密钥后点「连接」。密钥与令牌均存放在系统钥匙串（`secretStorage`），不写进 `data.json`。
 - **过滤与去重**：支持通过「不读这些日历」胶囊列表排除特定日历；全天事件不占用螺旋时间弧段，仅列在固定事件列表中；日记内已手写同名同时段事件时自动去重。
 
 ---

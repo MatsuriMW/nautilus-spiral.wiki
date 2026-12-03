@@ -1,0 +1,127 @@
+# Day Review, 6D Analytics & Long-Range Overview
+
+[简体中文](05-Review-and-Calibration) · **English**
+
+This page covers Nautilus Spiral's three-tier review system: the sidebar **Day review**, 30-day **Estimate vs actual** calibration, the **6-dimensional Spiral Review** dashboard (Day / Week / Month), and the **Long-Range Overview** multi-day workspace introduced in v2.8.0.
+
+---
+
+## 1. 📋 Day Review: Plan vs Actual
+
+Located at the bottom of the sidebar list (collapsible with live summary header such as `▸ 📋 Day review · Done 5/8 · +18m`), listing items in daily-note order:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/daily-review-section.png" width="420" alt="Done list showing Untimed badge and Day review section comparing estimates with actuals" />
+</p>
+<p align="center"><sub>Untimed marker in the Done group and per-task comparison in Day review</sub></p>
+
+| Status Badge | Meaning | Included in Header Variance? |
+|---|---|---|
+| **Compared** | Completed with recorded actual time; displays `actual − estimate` (amber when over) | ✅ Yes |
+| **Untimed** | Completed without logged actual duration (right-click to backfill) | ❌ No |
+| **In progress** | Currently `DOING`, showing elapsed time so far | ❌ No |
+| **Paused** | Open task with partial prior work logged | ❌ No |
+| **Not started** | Open to-do with no timing recorded yet | ❌ No |
+| **Unestimated** | Completed with actual time logged directly (e.g., `DONE 18:02 Draft 2h`) without prior estimate | ❌ No |
+
+### `🤖` AI-Logged Entries in Reviews
+- Standalone `🤖` entries **require no duration estimate**, display actual completion time and session duration directly, and **are excluded from personal variance comparisons and "Unestimated" labels**.
+- When a **human parent task** has `🤖` child subtasks with `- ⏱` spans, those child durations automatically **roll up into the parent's actual total** for comparison against the parent's estimate.
+
+---
+
+## 2. 📏 30-Day Calibration & Schedule Feedback
+
+Configured in **Review & timing** (default `30` days, up to `365` days), aggregating completed human tasks that carry both an estimate and actual duration:
+
+- **Overall accuracy**: total variance percentage, count of underestimated / overestimated / accurate (`±20%`) items, and median actual-to-estimate ratio;
+- **Category multipliers**: grouped by `#tag` and `[[WikiLink]]` project (e.g., `×1.6 #video`);
+- **Extreme outliers**: lists top underestimated and overestimated tasks with one-click jump back to the source journal line;
+- **Live scheduling feedback**: once a `#tag` or `[[project]]` reaches `≥ 2` samples with `≥ 15%` bias, hovering a matching open task suggests its historical expectation; at `≥ 10` total samples, the capacity header surfaces overall calibration hints.
+
+---
+
+## 3. 📊 6-Dimensional Spiral Review Dashboard (Day / Week / Month)
+
+Click **📏 Open full Day / Week / Month review ↗** at the bottom of the sidebar or run **Estimate vs actual (review)** to open the full dashboard tab:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/whats-new-review-dashboard.png" width="840" alt="6-dimensional Spiral Review dashboard with Day/Week/Month switcher, KPIs, time bill, 8-week trend, 24-hour rhythm, and rollover list" />
+</p>
+<p align="center"><sub>6-dimensional Spiral Review: time bills, 8-week calibration trend, 24-hour rhythm, human-AI leverage, and rollover diagnostics</sub></p>
+
+1. **Core KPI cards**: Estimation accuracy (ratio, within-`±20%` hit count, median), Mainline & plan fulfillment (including tasks stuck `≥ 3` days), Human-AI parallel leverage (ratio & tokens), and Focus integrity (mean block length, Pomodoro completion/interruption rate, daily events).
+2. **Time bill & daily stacked bars**: Breaks every day into **Mainline, Regular tasks, Fixed events, AI collaboration, Gaming (if enabled), and Unrecorded**.
+3. **8-week calibration trend**: Line chart tracking convergence toward `1.0×`.
+4. **24-hour rhythm heatmap & fragmentation diagnostics**: Hourly human focus, AI activity (including peak concurrency), and unrecorded gaps.
+5. **Agent Deck human-AI diagnostics (when paired)**: Mainline/plan alignment vs unplanned drift, AI-assisted vs solo estimation accuracy, and high-turn/unlinked rework session inspection.
+6. **Category calibration, top-5 bias lists, reason chips & export**:
+   - Tag high-variance items with preset or custom reason chips (stored locally for 180 days);
+   - Top-right buttons for **Write to today's note**, **Copy Markdown**, and **Delegate review to primary Agent** (using your customizable prompt template).
+
+---
+
+## 4. 🧭 Long-Range Overview: Multi-Day History Workspace (v2.8.0+)
+
+Switch to **Overview** in the Spiral Review header or run **Open long-term history overview (dial / cycle spiral)** to analyze 90–400 days of journals, Pomodoro logs, AI sessions, gaming logs, and annotations in one view (backed by incremental `overview-cache.json` for instant 90-day startup and background 400-day backfill):
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-dial.png" width="840" alt="Long-Range Overview workspace showing multi-day phase timeline, Key Findings sparklines, 30-day concentric dial, and Selected Day inspector" />
+</p>
+<p align="center"><sub>Long-Range Overview workspace: phase timeline, Key Findings strip, 30-day concentric dial, and Selected Day card</sub></p>
+
+### 4.1 Toolbar & Multi-Day Timeline
+- **Range & month shortcuts**: Switch `7 / 30 / 60 / 90` days or click any month tick to focus that full calendar month; scrub days via pointer drag or `←` / `→` keys.
+- **Human vs AI bars & coverage**: Upward bars reflect daily human work, inverted orange bars reflect AI runtime, and the bottom track distinguishes timed spans, completion-only inferred days, and missing notes.
+- **Automatic rhythm phases**: Segments rhythm shifts (`≥ 90m` start-time median shifts and `≥ 10d` missing gaps)—left-click to scope a phase, double-click or right-click to rename, with context bands and anomaly/note/rating/experiment markers overlaid.
+
+### 4.2 Multi-Day Concentric Dial
+- **Granularity & zoom controls**: Toggle **1 day** or **1 week** per ring (`90d` suggests week rings automatically); zoom and pan with scroll wheel, buttons, `+` / `-` / `0` keys, double-click, or full-width toggle (`⤢`).
+- **Draggable Time Window**: Enable **Time window** to drag-rotate or resize a radial window on the outer rim while the inner 48-bin half-hour frequency petals highlight matching output density.
+- **Median curves, filters & goals**: Renders smoothed start/end median curves (dotted ticks for inferred-only days), category & AI-line filters, optional calm rhythm goal guides, and subtle orange dots for outlier days.
+
+### 4.3 Cycle Spiral
+Wraps **Week / Month / Quarter / Year** into a continuous two-turn spiral matching the daily dial grammar with `‹` / `›` period stepping:
+- **Week mode**: Draws individual task arcs, completion dots, and AI rings;
+- **Month / Quarter / Year modes**: Colors days by activity intensity for the active filter and hatches missing journal days.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-cycle.png" width="420" alt="Cycle Spiral in Week mode showing task arcs, completion dots, and focused day outline" />
+      <br />
+      <sub><b>Cycle Spiral (Week)</b> — per-day task arcs and completion dots</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-cycle-month.png" width="420" alt="Cycle Spiral in Month mode shaded by daily intensity with mainline and anomaly markers" />
+      <br />
+      <sub><b>Cycle Spiral (Month)</b> — intensity shading with mainline and outlier markers</sub>
+    </td>
+  </tr>
+</table>
+
+### 4.4 Compare View
+Compare **Current vs Previous**, **Weekdays vs Weekends**, **Two Rhythm Phases** (arbitrary dropdown selection), **Before vs After Change**, or **Context vs Normal** side by side with two mini concentric dials, a 48-bin polar time-of-day delta radar (green outward = more, orange inward = less), and a multi-metric table with signed `Δ` columns.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-compare.png" width="520" alt="Compare View showing dual 30-day concentric dials, 48-bin polar delta chart, and delta metric table" />
+</p>
+<p align="center"><sub>Compare View: dual concentric dials, 48-bin hourly delta radar, and signed Δ metric table</sub></p>
+
+### 4.5 Selected Day & Time-Window Cards
+- **Mini spiral & timeline**: Displays the focused day's mini spiral (layered over a faint recent-baseline ring), itemized spans and completion points (including elapsed timed work on open tasks), and one-click **Open note / Open in spiral** or line jumps.
+- **Plan fulfillment, focus, rating & notes**: Reports completion rate, rollover streak, focus fragmentation, 1–5 self-rating, and review note (saved locally in Overview with one-click append to that day's journal).
+- **Time-window stats card**: When **Time window** is active, displays 6 window metrics with period-over-period delta arrows.
+
+### 4.6 Key Findings, Advanced Insights & Persistence
+- **Key Findings strip**: Surfaces outlier days, phase shifts, rollover streaks, strongest all-history habit correlation, and goal attainment with inline sparklines and one-click focus/compare/highlight buttons (plus **Restore range**).
+- **Show advanced & Action Suggestions**: **Show advanced** reveals **Habit Correlations** (400-day median comparisons with small-sample tags), **Rhythm Experiments**, **Special Contexts**, and **Rhythm Goals**; **Action Suggestions** can select peak windows on the dial, apply updated mainline nudges directly, log experiments, switch to AI-only lines, or append markdown summaries to today's review. All annotations persist in `overview-meta.json` inside the plugin folder.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-advanced.png" width="840" alt="Long-Range Overview advanced insight cards and Action Suggestions" />
+</p>
+<p align="center"><sub>Advanced insight cards and Action Suggestions: habit correlations, experiments, special contexts, rhythm goals, and direct actions</sub></p>
+
+---
+
+- Previous: [04 · Execution, Timing & Pomodoro](04-Execution-Timing-and-Pomodoro.en) · Next: [06 · Agent Deck, Calendars & Widgets](06-Integrations-and-Agent-Deck.en)
