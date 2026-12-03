@@ -79,6 +79,11 @@ Switch to **Overview** in the Spiral Review header or run **Open long-term histo
 - **Granularity & zoom controls**: Toggle **1 day** or **1 week** per ring (`90d` suggests week rings automatically); zoom and pan with scroll wheel, buttons, `+` / `-` / `0` keys, double-click, or full-width toggle (`⤢`).
 - **Draggable Time Window**: Enable **Time window** to drag-rotate or resize a radial window on the outer rim while the inner 48-bin half-hour frequency petals highlight matching output density.
 - **Median curves, filters & goals**: Renders smoothed start/end median curves (dotted ticks for inferred-only days), category & AI-line filters, optional calm rhythm goal guides, and subtle orange dots for outlier days.
+- **Core rhythm gravity ring & day-focus dimming (v2.8.2+)**: Inside the center bezel, a **rhythm gravity offset ring** shifts away from a centered dashed reference circle—its needle angle marks the active peak hour and its offset reflects routine concentration (toggling **Show AI lines** overlays a dashed AI gravity ring); hover or click a gravity ring to accentuate it and light up matching inner frequency petals, and click any outer day ring to highlight that day while gently dimming all others (click again or blank space to restore).
+
+> Live demo scrubbing the timeline in 30-day mode, updating the concentric dial, core rhythm gravity ring, and right-hand daily spiral in sync:
+
+https://github.com/user-attachments/assets/75e5259d-0c32-4ec6-b145-afb222ec4667
 
 ### 4.3 Cycle Spiral
 Wraps **Week / Month / Quarter / Year** into a continuous two-turn spiral matching the daily dial grammar with `‹` / `›` period stepping:
