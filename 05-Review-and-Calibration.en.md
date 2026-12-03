@@ -4,6 +4,8 @@
 
 This page covers Nautilus Spiral's three-tier review system: the sidebar **Day review**, 30-day **Estimate vs actual** calibration, the **6-dimensional Spiral Review** dashboard (Day / Week / Month), and the **Long-Range Overview** multi-day workspace introduced in v2.8.0.
 
+> **Pro Preview**: Daily spiral scheduling, journal logging, Pomodoro, and sidebar **Day review** stay **free forever**. Full 6-dimensional Spiral Review, Long-Range Overview, and AI planning profile export will later unlock via a License Key (**14-day full-featured free trial**; **$9** early-bird one-time perpetual purchase including 6 months of all version updates—owned versions remain usable forever with no forced renewal), and remain free for everyone during the current preview.
+
 ---
 
 ## 1. 📋 Day Review: Plan vs Actual
