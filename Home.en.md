@@ -48,8 +48,32 @@ Instead of forcing you to maintain a separate task database, Nautilus Spiral tre
 
 ---
 
+## Nautilus Spiral Pro (One-Time Purchase + Free Updates)
+
+Daily spiral scheduling stays **free forever**; deep multi-day analytics that turn scattered logs into long-term rhythm insights belong to **Nautilus Spiral Pro** (currently **free during open preview**).
+
+- **Free Forever**:
+  - Daily spiral scheduling
+  - Journal parsing
+  - Outer-rail Pomodoro
+  - Read-only calendar sync & sidebar **Day review**
+  - ...
+- **Pro Capabilities**:
+  - 6-dimensional Spiral Review
+  - 7–400d Long-Range Overview
+  - One-click AI daily planning profile
+  - Clear, complete long-term journal review
+  - Insights into daily rhythm & peak energy windows
+  - 3D visual analytics view (in progress)
+  - ...
+- **One-Time Perpetual License**: Pay **$9** once, own forever with 6 months of free version updates (no subscription; 14-day free trial later, unlock offline with your License Key—zero journal data leaves your device), **unlocking both the desktop plugin edition and the upcoming standalone iOS edition**.
+- **We value paid users' feedback**: Post ideas on the [Roadmap](https://matsuri.site/portfolio/journal-workflow/#wishlist) for priority consideration, or get your key at [Nautilus Spiral Pro](https://matsuri.site/portfolio/journal-workflow/#pro).
+
+---
+
 ## Links
 
+- **Nautilus Spiral Pro (One-Time Purchase + Free Updates)**: [View Benefits & Get License Key](https://matsuri.site/portfolio/journal-workflow/#pro)
 - **Repository**: [MatsuriMW/nautilus-spiral](https://github.com/MatsuriMW/nautilus-spiral)
 - **Releases**: [GitHub Releases](https://github.com/MatsuriMW/nautilus-spiral/releases/latest)
 - **Bug Reports**: [GitHub Issues](https://github.com/MatsuriMW/nautilus-spiral/issues)

@@ -23,6 +23,7 @@
 ---
 
 **Links**
+- [Nautilus Spiral Pro](https://matsuri.site/portfolio/journal-workflow/#pro)
 - [GitHub Repository](https://github.com/MatsuriMW/nautilus-spiral)
 - [Releases](https://github.com/MatsuriMW/nautilus-spiral/releases/latest)
 - [Issues](https://github.com/MatsuriMW/nautilus-spiral/issues)

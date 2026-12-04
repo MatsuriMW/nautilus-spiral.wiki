@@ -48,8 +48,32 @@
 
 ---
 
+## Nautilus Spiral Pro（买断制 + 后续免费更新）
+
+日常螺旋排程**永久免费**；把碎片日志炼成长期节律洞察的深度复盘能力，纳入 **Nautilus Spiral Pro**（当前**公测免费开放**中）。
+
+- **永久免费**：
+  - 日常螺旋排程
+  - 日记解析
+  - 外沿番茄钟
+  - 日历只读同步与侧栏「今日复盘」
+  - ……
+- **Pro 专属能力**：
+  - 六维螺旋复盘
+  - 7–400 天长程纵览
+  - 一键 AI 日规划画像
+  - 完整清晰的长期日记复盘
+  - 对作息节律、精力高峰的洞察
+  - 3D 信息展示图（制作中）
+  - ……
+- **买断制早鸟权益**：**¥48（国内）/$9（国外）** 一次买断永久可用，含半年内全部版本免费更新（无订阅续费；后续开启 14 天免费试用，输入激活码本地离线解锁、不上传任何日记数据），**可同时解锁桌面插件版与后续推出的独立 iOS 版**。
+- **我们重视付费用户的意见**：欢迎在 [Roadmap](https://matsuri.site/portfolio/journal-workflow/#wishlist) 提建议享优先考虑，或前往 [Nautilus Spiral Pro](https://matsuri.site/portfolio/journal-workflow/#pro) 购买早鸟激活码。
+
+---
+
 ## 相关链接
 
+- **Nautilus Spiral Pro（买断制 + 后续免费更新）**：[了解权益与购买激活码](https://matsuri.site/portfolio/journal-workflow/#pro)
 - **插件仓库**：[MatsuriMW/nautilus-spiral](https://github.com/MatsuriMW/nautilus-spiral)
 - **最新版本与更新日志**：[GitHub Releases](https://github.com/MatsuriMW/nautilus-spiral/releases/latest)
 - **问题反馈**：[GitHub Issues](https://github.com/MatsuriMW/nautilus-spiral/issues)
