@@ -4,7 +4,7 @@
 
 This page covers Nautilus Spiral's three-tier review system: the sidebar **Day review**, 30-day **Estimate vs actual** calibration, the **6-dimensional Spiral Review** dashboard (Day / Week / Month), and the **Long-Range Overview** multi-day workspace introduced in v2.8.0.
 
-> **Pro Preview**: Daily spiral scheduling, journal logging, Pomodoro, and sidebar **Day review** stay **free forever**. Full 6-dimensional Spiral Review, Long-Range Overview, and AI planning profile export will later unlock via a License Key (**14-day full-featured free trial**; **$9** early-bird one-time perpetual purchase including 6 months of all version updates—owned versions remain usable forever with no forced renewal), and remain free for everyone during the current preview.
+> **Pro License**: Daily 2D spiral scheduling, journal logging, Pomodoro, and sidebar **Day review** stay **free forever**. The **2.5D Main Spiral view**, full **6-dimensional Spiral Review**, **Long-Range Overview** (with **2.5D Dial & Cycle relief**), and **AI planning profile export** include a **14-day full-featured free trial** starting on your **2nd open of Review or 2.5D**, unlocking permanently via License Key (**$9** early-bird one-time perpetual purchase including 6 months of all version updates—owned versions remain usable forever with no forced renewal, supporting offline Keys and online 2-device activation).
 
 ---
 
@@ -83,6 +83,13 @@ Switch to **Overview** in the Spiral Review header or run **Open long-term histo
 - **Median curves, filters & goals**: Renders smoothed start/end median curves (dotted ticks for inferred-only days), category & AI-line filters, optional calm rhythm goal guides, and subtle orange dots for outlier days.
 - **Core rhythm gravity ring & day-focus dimming (v2.8.2+)**: Inside the center bezel, a **rhythm gravity offset ring** shifts away from a centered dashed reference circle—its needle angle marks the active peak hour and its offset reflects routine concentration (toggling **Show AI lines** overlays a dashed AI gravity ring); hover or click a gravity ring to accentuate it and light up matching inner frequency petals, and click any outer day ring to highlight that day while gently dimming all others (click again or blank space to restore).
 
+- **2.5D Workload Relief View**: Switch `2D` → **`2.5D`** in the dial toolbar (with Isometric / High-Angle camera, 360° drag rotation, wheel zoom, zoomed pan, and a `?` reading guide) to stack human effort at the base and concurrent AI workload on top (`1×–3×` ruler), colored by top AI projects (`Top 6 + Other`) with multi-day playback support.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-dial-25d.png" width="520" alt="Multi-Day Concentric Dial 2.5D view with stacked human + concurrent AI height, 1×–3× ruler, frequency petals, and AI project chips" />
+</p>
+<p align="center"><sub>Multi-Day Concentric Dial 2.5D view: stacked human + concurrent AI height, <code>1×–3×</code> workload scale &amp; AI project filter chips</sub></p>
+
 > Live demo scrubbing the timeline in 30-day mode, updating the concentric dial, core rhythm gravity ring, and right-hand daily spiral in sync:
 
 https://github.com/user-attachments/assets/75e5259d-0c32-4ec6-b145-afb222ec4667
@@ -90,7 +97,13 @@ https://github.com/user-attachments/assets/75e5259d-0c32-4ec6-b145-afb222ec4667
 ### 4.3 Cycle Spiral
 Wraps **Week / Month / Quarter / Year** into a continuous two-turn spiral matching the daily dial grammar with `‹` / `›` period stepping:
 - **Week mode**: Draws individual task arcs, completion dots, and AI rings;
-- **Month / Quarter / Year modes**: Colors days by activity intensity for the active filter and hatches missing journal days.
+- **Month / Quarter / Year modes**: Colors days by activity intensity for the active filter and hatches missing journal days;
+- **2.5D Cycle Relief**: Switch to **`2.5D`** to extrude each day/block by total human + AI volume with a scaled daily-total ruler across weeks, months, quarters, or full years.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-cycle-25d.png" width="520" alt="Cycle Spiral 2.5D view in Quarter mode extruding daily human + AI totals along two continuous turns" />
+</p>
+<p align="center"><sub>Cycle Spiral 2.5D view (Quarter): two continuous turns extruded by daily human + AI total volume</sub></p>
 
 <table>
   <tr>

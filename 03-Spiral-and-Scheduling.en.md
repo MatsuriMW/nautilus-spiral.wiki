@@ -98,8 +98,14 @@ Supports both **two-line detail cards** and **contour-aligned compact labels**, 
 </p>
 <p align="center"><sub>Unrecorded-gap inspection &amp; adaptive bottom callout placement</sub></p>
 
-### Schedule Presets, 6s Playback & Embedded Spirals
-- **Header toggles**: `👁` hides or shows completed blocks without altering your note; `▾` collapses or expands the spiral SVG.
+### Schedule Presets, 2.5D Main Spiral, 6s Playback & Embeds
+- **Header toggles**: `👁` hides or shows completed blocks without altering your note; the **layers toggle (`2.5D`)** (Pro · 14-day free trial; right-click switches **Isometric / High-Angle**) opens the 2.5D workload relief view; `▾` collapses or expands the spiral SVG.
+- **2.5D Main Spiral Workload Relief (Pro · 14-day free trial)**: Extrudes instantaneous concurrent load (human work + parallel AI sessions + Pomodoro + note pulses) along the two spiral turns with a `1×–3×` ruler at bottom-left, while gaming and upcoming scheduled items stay flat. Supports 360° drag rotation (pan when zoomed; hold `Shift` to keep rotating), wheel zoom, `Shift+wheel` yaw, double-click reset, and a `?` reading guide; exiting back to 2D flattens smoothly while retaining your current yaw until refresh or date change.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/spiral-25d.png" width="420" alt="Main Spiral 2.5D workload relief view with 1×–3× ruler and extruded concurrent human + AI workload" />
+</p>
+<p align="center"><sub>Main Spiral 2.5D Workload Relief (Pro): inspect concurrent human + AI workload peaks and active Pomodoros in 3D</sub></p>
 - **Sun/Moon schedule bounds**: Click the header schedule icon (or run **Set today's start / end time**) to override today's start/end (`10:30`, `1030`, `next day 02:30`), switch between built-in presets (**Regular 07–24**, **Late sleeper 08–28**, **Night owl 08–32**), or save custom presets. **Presets act only as defaults**: earlier or later entries automatically expand the spiral.
 
 <p align="center">

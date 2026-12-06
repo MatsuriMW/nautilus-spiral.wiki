@@ -40,9 +40,9 @@ Instead of forcing you to maintain a separate task database, Nautilus Spiral tre
 |---|---|
 | [01 · Install & Quick Start](01-Quick-Start.en) | Installation options, first-run behavior, daily-note path detection, missing-note policies, basic syntax, and experience presets |
 | [02 · Daily Note Syntax & Priorities](02-Daily-Note-Syntax.en) | Line parsing rules, status keywords & checkboxes, `todos:` batch containers, time/duration/progress syntax, `[#A]` mainline & badges, parent-child inheritance & budget dedup, cross-note mirror blocks |
-| [03 · Spiral Dial, Scheduling & Capacity](03-Spiral-and-Scheduling.en) | Spiral track layers, auto-scheduling queue (split-chunk / whole-task / parallel / event order barrier), capacity & dual budgets, 4-state outer labels, schedule presets, 6s playback & embedded spirals |
+| [03 · Spiral Dial, Scheduling & Capacity](03-Spiral-and-Scheduling.en) | Spiral track layers, auto-scheduling queue (split-chunk / whole-task / parallel / event order barrier), capacity & dual budgets, 4-state outer labels, **2.5D Main Spiral relief (Pro)**, schedule presets, 6s playback & embedded spirals |
 | [04 · Execution, Timing & Pomodoro](04-Execution-Timing-and-Pomodoro.en) | Sidebar quick actions, task pinning (v2.7.11+), cascading right-click submenus & blank-slot creation (v2.7.12+), `DOING` auto-timing & `- ⏱` writeback, concurrency/idle guards, Pomodoro & untimed backfill |
-| [05 · Day Review, 6D Analytics & Overview](05-Review-and-Calibration.en) | Day review states, 30-day category calibration, 6-dimensional Spiral Review dashboard (Day/Week/Month), and v2.8.0 Long-Range Overview multi-day workspace |
+| [05 · Day Review, 6D Analytics & Overview](05-Review-and-Calibration.en) | Day review states, 30-day category calibration, 6-dimensional Spiral Review dashboard (Day/Week/Month), and v2.8.0+ Long-Range Overview workspace (**2.5D Dial & Cycle relief**) |
 | [06 · Agent Deck, Calendars & Widgets](06-Integrations-and-Agent-Deck.en) | Agent Deck integration, standalone 5-agent fallback, read-only macOS & Google Calendar (with OAuth setup), gaming time tracking, macOS widgets, Telegram Companion & cross-platform matrix |
 | [07 · Settings, Commands & FAQ](07-Settings-Commands-and-FAQ.en) | 6-tab settings reference, Command Palette directory, live status modal, and troubleshooting FAQ |
 
@@ -50,23 +50,23 @@ Instead of forcing you to maintain a separate task database, Nautilus Spiral tre
 
 ## Nautilus Spiral Pro (One-Time Purchase + Free Updates)
 
-Daily spiral scheduling stays **free forever**; deep multi-day analytics that turn scattered logs into long-term rhythm insights belong to **Nautilus Spiral Pro** (currently **free during open preview**).
+Daily 2D spiral scheduling stays **free forever**; deep multi-day analytics and **2.5D Workload Relief Views** belong to **Nautilus Spiral Pro** (**14-day full free trial** starting on your 2nd open of Review or Main Spiral 2.5D).
 
 - **Free Forever**:
-  - Daily spiral scheduling
+  - Daily 2D spiral scheduling
   - Journal parsing
   - Outer-rail Pomodoro
   - Read-only calendar sync & sidebar **Day review**
   - ...
 - **Pro Capabilities**:
-  - 6-dimensional Spiral Review
-  - 7–400d Long-Range Overview
+  - **2.5D Main Spiral workload relief view** (Isometric / High-Angle, 360° turntable, 1×–3× concurrency relief, smooth morph)
+  - **7–400d Long-Range Overview** (with **2.5D Multi-Day Dial & Cycle Spiral** relief views)
+  - 6-dimensional Spiral Review (Day / Week / Month)
   - One-click AI daily planning profile
   - Clear, complete long-term journal review
   - Insights into daily rhythm & peak energy windows
-  - 3D visual analytics view (in progress)
   - ...
-- **One-Time Perpetual License**: Pay **$9** once, own forever with 6 months of free version updates (no subscription; 14-day free trial later, unlock offline with your License Key—zero journal data leaves your device), **unlocking both the desktop plugin edition and the upcoming standalone iOS edition**.
+- **One-Time Perpetual License**: Pay **$9** once, own forever with 6 months of free version updates (no subscription; 14-day free trial starting on your 2nd Pro open, supporting both offline Keys and online two-device activation—zero journal data leaves your device), **unlocking both the desktop plugin edition and the upcoming standalone iOS edition**.
 - **We value paid users' feedback**: Post ideas on the [Roadmap](https://matsuri.site/portfolio/journal-workflow/#wishlist) for priority consideration, or get your key at [Nautilus Spiral Pro](https://matsuri.site/portfolio/journal-workflow/#pro).
 
 ---
