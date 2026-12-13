@@ -100,7 +100,7 @@ Supports both **two-line detail cards** and **contour-aligned compact labels**, 
 
 ### Schedule Presets, 2.5D Main Spiral, 6s Playback & Embeds
 - **Header toggles**: `👁` hides or shows completed blocks without altering your note; the **layers toggle (`2.5D`)** (Pro · 14-day free trial; right-click switches **Isometric / High-Angle**) opens the 2.5D workload relief view; `▾` collapses or expands the spiral SVG.
-- **2.5D Main Spiral Workload Relief (Pro · 14-day free trial)**: Extrudes instantaneous concurrent load (human work + parallel AI sessions + Pomodoro + note pulses) along the two spiral turns with a `1×–3×` ruler at bottom-left, while gaming and upcoming scheduled items stay flat. Supports 360° drag rotation (pan when zoomed; hold `Shift` to keep rotating), wheel zoom, `Shift+wheel` yaw, double-click reset, and a `?` reading guide; exiting back to 2D flattens smoothly while retaining your current yaw until refresh or date change.
+- **2.5D Main Spiral Workload Relief (Pro · 14-day free trial)**: Extrudes instantaneous concurrent load (human work + parallel AI sessions + Pomodoro + note pulses) along the two spiral turns with a `1×–3×` ruler at bottom-left, while gaming and upcoming scheduled items stay flat. Supports 360° drag rotation (pan when zoomed; hold `Shift` to keep rotating), wheel zoom, `Shift+wheel` yaw, double-click reset, and a `?` reading guide; exiting back to 2D smoothly levels and resets rotation cleanly without retaining prior yaw.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/spiral-25d.png" width="420" alt="Main Spiral 2.5D workload relief view with 1×–3× ruler and extruded concurrent human + AI workload" />

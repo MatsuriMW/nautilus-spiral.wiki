@@ -18,7 +18,7 @@ Open **Settings → Nautilus Spiral** in Obsidian to browse all 6 tabs and their
 | Tab | Configuration Scope |
 |---|---|
 | **1. Schedule & journal** | Schedule presets (Regular / Late sleeper / Night owl / Custom), default start/end hours, day start cutoff, auto-detect daily-note folder & format or manual override, missing-note policy (auto/manual template). |
-| **2. Calendar & reminders** | macOS Calendar toggle & excluded calendar pills, Google Calendar OAuth setup, max concurrent `DOING` limit, idle auto-pause hours, mainline nudge times, system sound cues, and Discord Webhook (advanced). |
+| **2. Calendar & reminders** | macOS Calendar toggle, Google Calendar OAuth setup, **iCal subscriptions (up to 10 secret HTTPS feeds; Google / iCal both require Obsidian 1.11.5+ encrypted storage)**, excluded calendar pills, max concurrent `DOING` limit, idle auto-pause hours, mainline nudge times, system sound cues, and Discord Webhook (advanced). |
 | **3. Display & appearance** | Top experience presets (**Estimate-first (light)** / **Full execution & review**), mainline toggles & goal prompt, top Pomodoro bar toggle, split-chunk scheduling & min chunk size, **Schedule top-level human tasks only**, event-order barrier, status bar, UI audio, unrecorded hatching, custom status palette, and important marker pills. |
 | **4. Review & timing** | Write actual time spans back to note, Day review toggle, N-day estimate calibration & range, default Full Review period (Day/Week/Month), trend/rhythm/agent-card toggles, custom deviation reason chips, and AI review prompt template. |
 | **5. Agents & activity** | Unified source card with deep link when paired with Agent Deck; standalone 5-agent toggles and primary Agent selector; gaming time tracking (Steam watcher, optional non-Steam process matching, note writeback). |
@@ -40,14 +40,17 @@ Nautilus Spiral binds **zero default global hotkeys**; bind any command in **Set
 | **Open Nautilus Spiral** | Open or focus the Nautilus Spiral sidebar view |
 | **How's today going: doing, capacity, up next** | Pop up live status summary modal with active timer and capacity |
 | **Estimate vs actual (review)** | Open the full Day / Week / Month 6-dimensional Spiral Review tab |
-| **Open long-term history overview (dial / cycle spiral)** | Open the Long-Range Overview multi-day history workspace |
+| **Open long-term history overview (dial / cycle spiral)** | Open the Long-Range Overview multi-day history workspace (Dial, Cycle, Streamgraph & Compare) |
+| **Copy AI daily planning prompt for today (with time profile)** | Copy AI planning prompt with 30-day time-consumption profile and today's schedule/capacity |
+| **Copy AI daily planning prompt for tomorrow (with time profile)** | Copy AI planning prompt with historical time profile and tomorrow's schedule/capacity |
+| **Copy AI daily planner Skill (SKILL.md for local agents)** | Copy the `SKILL.md` specification for local coding/knowledge agents |
 | **Start Pomodoro / Stop current Pomodoro** | Bind to active human `DOING` task or start/stop a standalone Pomodoro |
 | **Start Pomodoro for task at cursor** | Mark the open human task under cursor `DOING` and start a Pomodoro |
 | **Set today's start / end time** | Open today's actual wake/end override modal |
 | **Open today's daily note** | Open (or create per policy) today's daily note using your day cutoff |
 | **Insert spiral into daily note** | Insert a read-only ```` ```nautilus-spiral ``` ```` code block at cursor |
 | **Agent sessions for what I'm doing** | List AI sessions linked to your active `DOING` task or running now |
-| **Refresh calendars** | Immediately reload macOS / Google Calendar caches and history view |
+| **Reload calendars (macOS Calendar / Google Calendar)** | Immediately reload macOS / Google / iCal calendar caches and history view |
 | **Open Nautilus Spiral guide & example note** | Open or recreate the built-in bilingual example note |
 | **Check for Nautilus Spiral updates** | Manually check GitHub Releases for a newer version |
 

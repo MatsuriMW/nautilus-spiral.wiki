@@ -19,6 +19,7 @@ On its own, Nautilus Spiral is a complete daily planner and Pomodoro timer. Alon
 - **Shared single data source**: When coexisting, Nautilus Spiral consumes Agent Deck's unified 21+ agent store, skips its own disk log scan, and hides duplicate bottom 7-day bars and `🤖N` badges.
 - **Shared day cutoff & missing-note policy**: Updating **Day start cutoff** or `journalPolicy` in Nautilus Spiral propagates immediately to Agent Deck.
 - **Independent `⏱` logs**: Manual Pomodoro/work `- ⏱` bullets and Agent Deck `- ⏱ ... <!-- ad-clock:... -->` bullets coexist under the same task without overwriting each other and merge cleanly in timelines and reviews.
+- **Cross-day continuation tracking (v2.11.2+)**: When Agent Deck logs a cross-day continuation reference (`📎 [[...#^block-id]] <!-- ad-cont:... -->`) in today's daily note, Nautilus Spiral joins it by origin block ID into a dedicated **Continued sessions** group showing today's worked intervals, live round, and activity status—without rescheduling it as an open human to-do or counting it toward human capacity—while normalizing cross-day clocks cleanly across Overview and Review.
 
 ### Standalone Fallback (Without Agent Deck)
 When Agent Deck is absent, desktop builds automatically scan local session logs from 5 AI clients for inner-ring rendering and 7-day bars:
@@ -32,17 +33,18 @@ When Agent Deck is absent, desktop builds automatically scan local session logs 
 
 ---
 
-## 2. Read-Only Calendar Sync (macOS & Google Calendar)
+## 2. Read-Only Calendar Sync (macOS Calendar, Google Calendar & iCal Subscriptions)
 
-Both integrations are **strictly read-only**—they never modify external calendars or hardcode calendar events into your notes, and automatically deduplicate overlapping items:
+All three calendar channels are **strictly read-only**—they never modify external calendars or hardcode events into your notes, and automatically deduplicate overlapping items. Both **Google Calendar OAuth** and **iCal subscriptions** require **Obsidian 1.11.5 or later** for encrypted `secretStorage` (legacy plaintext entries are migrated to the system keychain and removed automatically):
 
 - **macOS Calendar**: Enable **Read macOS Calendar** in **Calendar & reminders**. Requires Xcode Command Line Tools (`xcode-select --install`) and granting Obsidian calendar access on first prompt. Displays all calendars visible in Apple Calendar (iCloud, Exchange, subscribed, etc.) and clicks through to the Calendar app.
-- **Google Calendar**: Uses your own Google Cloud Desktop OAuth client (never embeds a shared plugin secret). One-time setup:
+- **Google Calendar (OAuth client)**: Uses your own Google Cloud Desktop OAuth client (never embeds a shared plugin secret). One-time setup:
   1. Create a project in [Google Cloud Console](https://console.cloud.google.com/).
   2. In **APIs & Services → Library**, search for and enable **Google Calendar API**.
   3. Under **OAuth consent screen**, choose **External**, fill in app name/email, and add your own Google account under **Test users** (note: apps left in *Testing* expire tokens every 7 days; publish the app if you want long-lived tokens).
   4. Under **Credentials → Create Credentials → OAuth client ID**, choose **Desktop app** to obtain your Client ID and Client Secret.
   5. In Nautilus Spiral's **Calendar & reminders** tab, enable **Read Google Calendar**, paste the ID and Secret, and click **Connect**. Credentials and tokens are stored in system keychain (`secretStorage`), never inside `data.json`.
+- **iCal Subscriptions (Google secret address, v2.10.0+)**: If you prefer not to set up a Google Cloud OAuth client, open a calendar's **Settings and sharing → Integrate calendar** in Google Calendar, copy the **Secret address in iCal format**, and paste up to **10** `https://` (or `webcal://`) URLs one per line under **Calendar & reminders → Read iCal subscriptions**. Includes a 10-minute cache, multi-day splitting, and common `RRULE` recurrence expansion (with a count notice for unsupported rules); URLs act like calendar passwords, stay encrypted in system keychain, and are never echoed back in the UI or error messages.
 - **Filtering & deduplication**: Exclude specific calendars via **Ignore these calendars** pills; all-day events stay listed under Fixed events without occupying spiral arcs; events already written in your note with the same title and span are deduplicated.
 
 ---
@@ -81,7 +83,8 @@ The repository's `widgets/` folder includes native macOS WidgetKit source (`Naut
 | Local AI scan (5 clients) & terminal resume | ✅ Terminal | ✅ Windows Terminal / cmd | ⚠️ Read note / copy command only |
 | Steam / process gaming tracker | ✅ Full | ✅ Full | ❌ Gracefully disabled |
 | macOS Calendar (EventKit) | ✅ Supported | ❌ — | ❌ — |
-| Google Calendar (read-only OAuth) | ✅ Supported | ✅ Supported | ❌ Authorize on desktop |
+| Google Calendar (read-only OAuth) | ✅ Supported (Obsidian ≥ 1.11.5) | ✅ Supported (Obsidian ≥ 1.11.5) | ❌ Authorize on desktop |
+| iCal subscriptions (secret HTTPS feeds) | ✅ Supported (Obsidian ≥ 1.11.5) | ✅ Supported (Obsidian ≥ 1.11.5) | ⚠️ Requires Obsidian ≥ 1.11.5 encrypted storage |
 | Sound cues | ✅ WebAudio + `afplay` | ✅ WebAudio + `SoundPlayer` | ✅ WebAudio |
 | macOS Desktop Widgets | ✅ Supported | ❌ — | ❌ — |
 

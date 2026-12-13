@@ -14,7 +14,7 @@
 
 > **Render today's daily note events, to-dos, Pomodoro reservations, and AI session spans into a live 12-hour spiral timeline.**
 >
-> Complete feature reference for **Nautilus Spiral (v2.8.0+)** covering data model, daily-note syntax, auto-scheduling, automatic timing & Pomodoro, Day/6D/Long-Range Overview analytics, and external integrations.
+> Complete feature reference for **Nautilus Spiral (v2.11+)** covering data model, daily-note syntax, auto-scheduling, automatic timing & Pomodoro, Day/6D/Long-Range Overview analytics, and external integrations.
 
 ---
 
@@ -42,8 +42,8 @@ Instead of forcing you to maintain a separate task database, Nautilus Spiral tre
 | [02 · Daily Note Syntax & Priorities](02-Daily-Note-Syntax.en) | Line parsing rules, status keywords & checkboxes, `todos:` batch containers, time/duration/progress syntax, `[#A]` mainline & badges, parent-child inheritance & budget dedup, cross-note mirror blocks |
 | [03 · Spiral Dial, Scheduling & Capacity](03-Spiral-and-Scheduling.en) | Spiral track layers, auto-scheduling queue (split-chunk / whole-task / parallel / event order barrier), capacity & dual budgets, 4-state outer labels, **2.5D Main Spiral relief (Pro)**, schedule presets, 6s playback & embedded spirals |
 | [04 · Execution, Timing & Pomodoro](04-Execution-Timing-and-Pomodoro.en) | Sidebar quick actions, task pinning (v2.7.11+), cascading right-click submenus & blank-slot creation (v2.7.12+), `DOING` auto-timing & `- ⏱` writeback, concurrency/idle guards, Pomodoro & untimed backfill |
-| [05 · Day Review, 6D Analytics & Overview](05-Review-and-Calibration.en) | Day review states, 30-day category calibration, 6-dimensional Spiral Review dashboard (Day/Week/Month), and v2.8.0+ Long-Range Overview workspace (**2.5D Dial & Cycle relief**) |
-| [06 · Agent Deck, Calendars & Widgets](06-Integrations-and-Agent-Deck.en) | Agent Deck integration, standalone 5-agent fallback, read-only macOS & Google Calendar (with OAuth setup), gaming time tracking, macOS widgets, Telegram Companion & cross-platform matrix |
+| [05 · Day Review, 6D Analytics & Overview](05-Review-and-Calibration.en) | Day review states, 30-day category calibration, 6-dimensional Spiral Review dashboard (Day/Week/Month), Long-Range Overview workspace (**2.5D Dial & Cycle relief**, **Streamgraph · Galaxy / Ink**, Compare & Insights), and **one-click AI daily planning prompt** |
+| [06 · Agent Deck, Calendars & Widgets](06-Integrations-and-Agent-Deck.en) | Agent Deck integration & **cross-day continuation tracking**, standalone 5-agent fallback, read-only macOS / Google / **iCal subscription** calendars, gaming time tracking, macOS widgets, Telegram Companion & cross-platform matrix |
 | [07 · Settings, Commands & FAQ](07-Settings-Commands-and-FAQ.en) | 6-tab settings reference, Command Palette directory, live status modal, and troubleshooting FAQ |
 
 ---
@@ -60,7 +60,7 @@ Daily 2D spiral scheduling stays **free forever**; deep multi-day analytics and 
   - ...
 - **Pro Capabilities**:
   - **2.5D Main Spiral workload relief view** (Isometric / High-Angle, 360° turntable, 1×–3× concurrency relief, smooth morph)
-  - **7–400d Long-Range Overview** (with **2.5D Multi-Day Dial & Cycle Spiral** relief views)
+  - **7–400d Long-Range Overview** (with **2.5D Multi-Day Dial & Cycle Spiral** relief views plus **Streamgraph** in **Galaxy / Ink** skins tracking project time, model tokens, AI assistants, and energy mix over time)
   - 6-dimensional Spiral Review (Day / Week / Month)
   - One-click AI daily planning profile
   - Clear, complete long-term journal review

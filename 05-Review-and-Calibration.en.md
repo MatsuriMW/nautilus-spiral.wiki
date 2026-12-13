@@ -2,9 +2,9 @@
 
 [简体中文](05-Review-and-Calibration) · **English**
 
-This page covers Nautilus Spiral's three-tier review system: the sidebar **Day review**, 30-day **Estimate vs actual** calibration, the **6-dimensional Spiral Review** dashboard (Day / Week / Month), and the **Long-Range Overview** multi-day workspace introduced in v2.8.0.
+This page covers Nautilus Spiral's review and long-range insight system: the sidebar **Day review**, 30-day **Estimate vs actual** calibration, the **6-dimensional Spiral Review** dashboard (Day / Week / Month), the **Long-Range Overview** multi-day workspace (with **v2.11+ Streamgraph**), and the **one-click AI daily planning prompt**.
 
-> **Pro License**: Daily 2D spiral scheduling, journal logging, Pomodoro, and sidebar **Day review** stay **free forever**. The **2.5D Main Spiral view**, full **6-dimensional Spiral Review**, **Long-Range Overview** (with **2.5D Dial & Cycle relief**), and **AI planning profile export** include a **14-day full-featured free trial** starting on your **2nd open of Review or 2.5D**, unlocking permanently via License Key (**$9** early-bird one-time perpetual purchase including 6 months of all version updates—owned versions remain usable forever with no forced renewal, supporting offline Keys and online 2-device activation).
+> **Pro License**: Daily 2D spiral scheduling, journal logging, Pomodoro, and sidebar **Day review** stay **free forever**. The **2.5D Main Spiral view**, full **6-dimensional Spiral Review**, **Long-Range Overview** (with **2.5D Dial & Cycle relief** and **Streamgraph** in Galaxy / Ink skins), and **AI planning profile export** include a **14-day full-featured free trial** starting on your **2nd open of Review or 2.5D**, unlocking permanently via License Key (**$9** early-bird one-time perpetual purchase including 6 months of all version updates—owned versions remain usable forever with no forced renewal, supporting offline Keys and online 2-device activation).
 
 ---
 
@@ -63,9 +63,9 @@ Click **📏 Open full Day / Week / Month review ↗** at the bottom of the side
 
 ---
 
-## 4. 🧭 Long-Range Overview: Multi-Day History Workspace (v2.8.0+)
+## 4. 🧭 Long-Range Overview: Multi-Day History Workspace (v2.8.0+ / v2.11+ Streamgraph)
 
-Switch to **Overview** in the Spiral Review header or run **Open long-term history overview (dial / cycle spiral)** to analyze 90–400 days of journals, Pomodoro logs, AI sessions, gaming logs, and annotations in one view (backed by incremental `overview-cache.json` for instant 90-day startup and background 400-day backfill):
+Switch to **Overview** in the Spiral Review header or run **Open long-term history overview (dial / cycle spiral)** to analyze 90–400 days of journals, Pomodoro logs, AI sessions, gaming logs, and annotations in one view (backed by incremental `overview-cache.json` v4 pre-aggregating `aiModels` / `aiAgents` for instant 90-day startup and background 400-day backfill):
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-dial.png" width="840" alt="Long-Range Overview workspace showing multi-day phase timeline, Key Findings sparklines, 30-day concentric dial, and Selected Day inspector" />
@@ -73,7 +73,7 @@ Switch to **Overview** in the Spiral Review header or run **Open long-term histo
 <p align="center"><sub>Long-Range Overview workspace: phase timeline, Key Findings strip, 30-day concentric dial, and Selected Day card</sub></p>
 
 ### 4.1 Toolbar & Multi-Day Timeline
-- **Range & month shortcuts**: Switch `7 / 30 / 60 / 90` days or click any month tick to focus that full calendar month; scrub days via pointer drag or `←` / `→` keys.
+- **Range & month shortcuts**: Opens to the last 7 days by default; switch `7 / 30 / 60` days or enter a **Custom** day count (`1–400` days), or click any month tick to focus that full calendar month; scrub days via pointer drag or `←` / `→` keys.
 - **Human vs AI bars & coverage**: Upward bars reflect daily human work, inverted orange bars reflect AI runtime, and the bottom track distinguishes timed spans, completion-only inferred days, and missing notes.
 - **Automatic rhythm phases**: Segments rhythm shifts (`≥ 90m` start-time median shifts and `≥ 10d` missing gaps)—left-click to scope a phase, double-click or right-click to rename, with context bands and anomaly/note/rating/experiment markers overlaid.
 
@@ -120,7 +120,32 @@ Wraps **Week / Month / Quarter / Year** into a continuous two-turn spiral matchi
   </tr>
 </table>
 
-### 4.4 Compare View
+### 4.4 Streamgraph (Galaxy / Ink · Pro)
+
+Click **`Stream`** in the **Spiral Review → Overview** toolbar (Pro · 14-day free trial) to visualize **how your time invested across projects, AI model token consumption, collaboration hours per AI assistant, and overall energy mix (mainline / planned / unplanned / events / games / AI) evolve and shift over time**:
+
+- **Dual visual skins**: Defaults to **Galaxy** (deep-space particle ribbons with optional **Drift** animation respecting reduced-motion settings); switch anytime to **Ink** (low-saturation paper ink with Nautilus shell striations adapting to Obsidian's light/dark theme).
+- **Four facets & three baselines**: Switch across **AI projects / Models / Agents / Energy**, and toggle **Stream (Wiggle) / 100% share / Stacked** baselines to compare flow shifts, proportional mix, and total daily volume.
+- **Smoothing, single-line readout & interactive focus**: Adjust the `1d–14d` Gaussian smoothing slider, expand to full width (`⤢`), or **Export PNG**. Hovering updates the single-line daily readout bar above the chart; **click a legend chip or double-click a ribbon to solo** (click/double-click again to clear), and **click the canvas to sync and inspect that day in the right-hand card**.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-stream-showcase-1.png" width="840" alt="Long-Range Overview Streamgraph (Galaxy skin): AI Projects time investment (left) and AI Models token consumption (right) over time" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-stream-showcase-2.png" width="840" alt="Long-Range Overview Streamgraph (Galaxy skin): AI Agents collaboration hours (left) and Energy Mix breakdown (right) over time" />
+</p>
+<p align="center"><sub>Streamgraph (Galaxy default skin): tracking AI Projects, AI Models (Tokens), AI Agents (Hours), and Energy Mix over time</sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-stream-ink.png" width="640" alt="Streamgraph Ink skin (AI projects) showing low-saturation paper-ink ribbons and Nautilus shell growth lines" />
+</p>
+<p align="center"><sub>Streamgraph · Ink Skin: low-saturation paper-ink ribbons and Nautilus shell striations matching Obsidian's theme</sub></p>
+
+> Interactive Streamgraph demo — hover single-line daily readouts, focus ribbons, and switch across Projects, Models & Energy (24s, silent):
+
+https://github.com/user-attachments/assets/1c323258-badd-45c2-83dc-0858cc415ec2
+
+### 4.5 Compare View
 Compare **Current vs Previous**, **Weekdays vs Weekends**, **Two Rhythm Phases** (arbitrary dropdown selection), **Before vs After Change**, or **Context vs Normal** side by side with two mini concentric dials, a 48-bin polar time-of-day delta radar (green outward = more, orange inward = less), and a multi-metric table with signed `Δ` columns.
 
 <p align="center">
@@ -128,12 +153,12 @@ Compare **Current vs Previous**, **Weekdays vs Weekends**, **Two Rhythm Phases**
 </p>
 <p align="center"><sub>Compare View: dual concentric dials, 48-bin hourly delta radar, and signed Δ metric table</sub></p>
 
-### 4.5 Selected Day & Time-Window Cards
+### 4.6 Selected Day & Time-Window Cards
 - **Mini spiral & timeline**: Displays the focused day's mini spiral (layered over a faint recent-baseline ring), itemized spans and completion points (including elapsed timed work on open tasks), and one-click **Open note / Open in spiral** or line jumps.
 - **Plan fulfillment, focus, rating & notes**: Reports completion rate, rollover streak, focus fragmentation, 1–5 self-rating, and review note (saved locally in Overview with one-click append to that day's journal).
 - **Time-window stats card**: When **Time window** is active, displays 6 window metrics with period-over-period delta arrows.
 
-### 4.6 Key Findings, Advanced Insights & Persistence
+### 4.7 Key Findings, Advanced Insights & Persistence
 - **Key Findings strip**: Surfaces outlier days, phase shifts, rollover streaks, strongest all-history habit correlation, and goal attainment with inline sparklines and one-click focus/compare/highlight buttons (plus **Restore range**).
 - **Show advanced & Action Suggestions**: **Show advanced** reveals **Habit Correlations** (400-day median comparisons with small-sample tags), **Rhythm Experiments**, **Special Contexts**, and **Rhythm Goals**; **Action Suggestions** can select peak windows on the dial, apply updated mainline nudges directly, log experiments, switch to AI-only lines, or append markdown summaries to today's review. All annotations persist in `overview-meta.json` inside the plugin folder.
 
@@ -141,6 +166,18 @@ Compare **Current vs Previous**, **Weekdays vs Weekends**, **Two Rhythm Phases**
   <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/overview-advanced.png" width="840" alt="Long-Range Overview advanced insight cards and Action Suggestions" />
 </p>
 <p align="center"><sub>Advanced insight cards and Action Suggestions: habit correlations, experiments, special contexts, rhythm goals, and direct actions</sub></p>
+
+---
+
+## 5. 🗓 One-Click AI Daily Planning Prompt & Companion Agent Skill
+
+Click **`🗓 Copy AI Plan Prompt`** in Spiral Review or **`🗓 AI Plan`** in Long-Range Overview—or run **Copy AI daily planning prompt for today (with time profile)** (or tomorrow) from the Command Palette—to package your real history and target-day context in one click:
+
+- **Personal time-consumption profile**: 30-day wake/wrap-up medians, peak 3-hour focus window, category estimate multipliers by `#tag` / `[[project]]`, multi-day rollovers, and AI parallelism baseline;
+- **Target-day schedule constraints**: Today's or tomorrow's fixed events, read-only calendar events, open to-dos, and remaining schedulable capacity;
+- **Syntax-ready output rules**: Paste into any chat AI (ChatGPT, Claude, DeepSeek, etc.) to receive copy-ready Nautilus Spiral Markdown blocks.
+
+Local coding/knowledge agent users (Claude Code, Codex, OpenClaw, etc.) can run **Copy AI daily planner Skill (SKILL.md for local agents)** or read the standalone template and Skill spec in [AI Daily Planning Prompt & Companion Agent Skill](https://github.com/MatsuriMW/nautilus-spiral/blob/main/docs/ai-planner-prompt.md).
 
 ---
 
