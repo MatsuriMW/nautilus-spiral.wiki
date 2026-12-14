@@ -116,6 +116,30 @@ Supports both **two-line detail cards** and **contour-aligned compact labels**, 
 - **▷ 6-second day playback**: Replays events, completions, unrecorded stretches, and task flow across the entire day in 6 seconds with a live clock caption—completely read-only.
 - **Embedded daily spirals**: Insert an empty ```` ```nautilus-spiral ``` ```` code block (or run **Insert spiral into daily note**) to render that note's read-only spiral inside Reading View and Live Preview, complete with hover controls to toggle completed items or jump to the sidebar.
 
+## 5. Focus View: 1h Focus Now & Single-Task Focus
+
+The full-day spiral shows the whole layout; the focus view narrows down to the stretch of time or the one item in front of you.
+
+- **Focus Now (1h)**: Click the crosshair icon in the Main Spiral header (or run **Toggle Focus Now view**) to unroll the spiral into a horizontal timeline from 15 minutes before now to 45 minutes after, with "now" pinned at the left quarter. A one-line headline states the current situation: what's running and how much is left, how long until the next item when you're free, or that the next 45 minutes are clear. Cards below list the tasks and events inside the window, marking parts that run past either edge with "← from" / "→ until"; AI session rails and the Pomodoro track sit under the axis. **Show rest of today** temporarily brings back the full-day list.
+- **Single-task focus**: Right-click any task or event arc, outer label, or focus card; the first menu item is **◎ Focus this task / ◎ Focus this event** (the second is Pin). The timeline zooms to that item's full span. The first card summarizes start–end, actual vs. estimated time, and the human / 🤖 AI split, followed by each session (Worked / Planned), linked AI sessions, and dimmed overlapping items. "Left" counts only the planned sessions still ahead, never a gap where a fixed event splits the task; agent-recorded tasks without an estimate show "Xm done", matching the sidebar list. Click **← Spiral** or right-click **◎ Exit task focus** to return.
+- **2.5D unfold (Pro)**: When the Main Spiral is in 2.5D, the focus view is extruded by concurrent load too, and entering or leaving focus plays a 3D unfold / fold between spiral and timeline.
+- **Export**: While focused, **Copy image / Export PNG** in the header camera menu exports the focus view itself.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/focus-now-25d.png" width="420" alt="Focus Now 1h in 2.5D: horizontal timeline, headline, and task cards for the window" />
+      <br />
+      <sub>Focus Now 1h (2.5D): what's running and what's free in the hour ahead</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/wiki/MatsuriMW/nautilus-spiral/images/focus-task-25d.png" width="420" alt="Single-task focus in 2.5D: full task span, worked and planned sessions, linked AI session" />
+      <br />
+      <sub>Single-task focus (2.5D): one item's sessions, actual time, and linked AI sessions</sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
 - Previous: [02 · Daily Note Syntax & Priorities](02-Daily-Note-Syntax.en) · Next: [04 · Execution, Timing & Pomodoro](04-Execution-Timing-and-Pomodoro.en)

@@ -38,6 +38,7 @@ Nautilus Spiral binds **zero default global hotkeys**; bind any command in **Set
 | Command | Action |
 |---|---|
 | **Open Nautilus Spiral** | Open or focus the Nautilus Spiral sidebar view |
+| **Toggle Focus Now view** | Switch between the full-day spiral and the 1h Focus Now timeline; exits single-task focus if active |
 | **How's today going: doing, capacity, up next** | Pop up live status summary modal with active timer and capacity |
 | **Estimate vs actual (review)** | Open the full Day / Week / Month 6-dimensional Spiral Review tab |
 | **Open long-term history overview (dial / cycle spiral)** | Open the Long-Range Overview multi-day history workspace (Dial, Cycle, Streamgraph & Compare) |
